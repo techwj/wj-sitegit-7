@@ -1,0 +1,59 @@
+{
+  "siteId": "magical-uses-of-seasonings",
+  "generatedAt": "2026-06-02T15:35:13.199943",
+  "categories": [
+    "beginner-magical-uses-of-seasonings",
+    "advanced-magical-uses-of-seasonings",
+    "tips-magical-uses-of-seasonings",
+    "history-magical-uses-of-seasonings",
+    "trending-magical-uses-of-seasonings",
+    "tutorials-magical-uses-of-seasonings"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-magical-uses-of-seasonings",
+      "category_name": "Beginner Magical Uses of Seasonings"
+    },
+    {
+      "category_slug": "advanced-magical-uses-of-seasonings",
+      "category_name": "Advanced Magical Uses of Seasonings"
+    },
+    {
+      "category_slug": "tips-magical-uses-of-seasonings",
+      "category_name": "Magical Uses of Seasonings Tips"
+    },
+    {
+      "category_slug": "history-magical-uses-of-seasonings",
+      "category_name": "Magical Uses of Seasonings History"
+    },
+    {
+      "category_slug": "trending-magical-uses-of-seasonings",
+      "category_name": "Trending Magical Uses of Seasonings"
+    },
+    {
+      "category_slug": "tutorials-magical-uses-of-seasonings",
+      "category_name": "Magical Uses of Seasonings Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "magical-uses-of-seasonings",
+    "color_scheme": {
+      "name": "Forest Green",
+      "primary": "#166534",
+      "secondary": "#22c55e",
+      "accent": "#86efac",
+      "background": "#f0fdf4",
+      "text": "#14532d",
+      "light": "#dcfce7"
+    },
+    "font": {
+      "family": "Inter, system-ui, -apple-system, sans-serif",
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "layout": "sidebar",
+    "site_title": "Magical Uses of Seasonings Central",
+    "articles_per_row": 3
+  }
+}
